@@ -1,0 +1,12 @@
+# Não há dependências externas necessárias
+# O projeto usa apenas bibliotecas padrão do Python 3
+
+# Bibliotecas utilizadas (todas padrão do Python):
+# - socket: Para comunicação TCP
+# - threading: Para gerenciar múltiplas conexões simultâneas
+# - json: Para serialização de mensagens
+# - time: Para gerenciamento de tempo do leilão
+# - datetime: Para operações com data/hora
+# - sys: Para operações do sistema
+
+# Python 3.6+ é recomendado
